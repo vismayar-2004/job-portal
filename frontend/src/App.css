@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0px 0px 10px lightgray;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filters input {
+  padding: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+.pagination {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.dark .card {
+  background: #1e1e1e;
+}
+
+.dark input {
+  background: #333;
+  color: white;
+}
+
+.dark button {
+  background: white;
+  color: black;
+}
+
+.dark-btn {
+  margin: 10px;
+}
